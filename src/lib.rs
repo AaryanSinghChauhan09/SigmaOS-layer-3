@@ -265,7 +265,7 @@ mod tests {
         h.ttl = 32;
         // Act
         let mut bytes = h.encode();
-        bytes.extend(std::iter::repeat(0u8).take(32)); // payload
+        bytes.extend(std::iter::repeat_n(0u8, 32)); // payload
         let (back, payload_len) = Ipv4Header::decode(&bytes).unwrap();
         // Assert
         assert_eq!(back.src, h.src);
@@ -305,7 +305,7 @@ mod tests {
         ));
         // corrupt checksum field
         let mut bytes2 = h.encode();
-        bytes2.extend(std::iter::repeat(0u8).take(4));
+        bytes2.extend(std::iter::repeat_n(0u8, 4));
         bytes2[10] ^= 0xff;
         assert_eq!(
             Ipv4Header::decode(&bytes2),
