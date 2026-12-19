@@ -1,6 +1,6 @@
 ---
 name: sigmaos-layer-3-maintenance
-description: Maintain SigmaOS-layer-3 (sigmaos): OSI layer 3 (network): IPv4 header codec — IHL/options, fragmentation, DSCP/ECN, internet checksum
+description: "Maintain SigmaOS-layer-3 (sigmaos): OSI layer 3 (network): IPv4 header codec — IHL/options, fragmentation, DSCP/ECN, internet checksum"
 ---
 
 # SigmaOS-layer-3 Maintenance & Parity Skill
