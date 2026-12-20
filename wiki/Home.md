@@ -1,6 +1,6 @@
 # SigmaOS-layer-3
 
-SigmaOS sigmaos-layer-3 component
+OSI layer 3 (network): IPv4 header codec — IHL/options, fragmentation, DSCP/ECN, internet checksum.
 
 ## Overview
 
