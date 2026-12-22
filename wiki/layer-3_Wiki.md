@@ -6,7 +6,7 @@ OSI layer 3 (network): IPv4 header codec — IHL/options, fragmentation, DSCP/EC
 
 SigmaOS-layer-3 is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `layer-3`, `sigmaos-layer-3`
 
 **Depends on:** (none)
 
