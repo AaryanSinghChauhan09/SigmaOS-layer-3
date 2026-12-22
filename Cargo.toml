@@ -3,7 +3,7 @@ name = "SigmaOS-layer-3"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS layer-3 component"
+description = "OSI layer 3 (network): IPv4 header codec — IHL/options, fragmentation, DSCP/ECN, internet checksum"
 
 [lib]
 name = "layer_3"
