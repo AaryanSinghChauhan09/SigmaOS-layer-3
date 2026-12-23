@@ -16,4 +16,4 @@ provides = ["layer-3", "sigmaos-layer-3"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
